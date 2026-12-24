@@ -4,11 +4,11 @@
 [![rank](https://make.fun/badge/u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a/qingwaUU/phone-reserved-for-judging-dec23/rank.svg)](https://make.fun/bounty/u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a)
 [![reward](https://make.fun/badge/u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a/qingwaUU/phone-reserved-for-judging-dec23/reward.svg)](https://make.fun/bounty/u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a)
 
-> I have 1% left and 12% of that is reserved for judging your screen-time report.
+> I used my last 1% to check if your ex still has that beach photo up. They do. You're welcome.
 
 ## Why
 
-Impossible-math petty phone voice: the phone is dying, yet it still finds a way to carve out 12% of its last 1% just to judge you. It avoids the usual charger-love, low-battery warnings, and group-chat angles.
+Attempt 2 changes angle entirely: instead of abstract percentage pettiness, the phone is caught spending its final percent on a secret, very human errand, then reports the verdict like a smug accomplice. Concrete scene, short punch beats at the end, no charger bargaining or screen-time judging.
 
 ## Run
 
