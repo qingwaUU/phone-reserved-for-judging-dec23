@@ -1,16 +1,16 @@
-"""Reserved for Judging — a make.fun one-liner entry, attempt 2.
+"""Search Party — a make.fun one-liner entry, attempt 3.
 
-The phone did not die heroically. It spent its final percent on a
-secret errand nobody asked it to run, then reported back like an
-accomplice who expects gratitude for the damage. One concrete
-scene, one short verdict, one smug sign-off: the punch lands last.
+Attempt 1 was abstract and meta and ranked near the bottom, so this
+attempt is one concrete visual scene: an hour-long search conducted
+with the missing object's own flashlight. The excuse explains the 1%
+directly, needs no setup, and the punch lands on the final words.
 """
 
 import os
 
 ENTRY = (
-    "I used my last 1% to check if your ex still has that beach "
-    "photo up. They do. You're welcome."
+    "My phone's at 1% because I spent an hour using its flashlight "
+    "to look for it."
 )
 
 assert len(ENTRY) <= 140, f"entry too long: {len(ENTRY)} > 140"
